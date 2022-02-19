@@ -1,0 +1,73 @@
+**********************Realtek 5G Dongle**********************
+--Building the Realtek dongle library
+aasim@aasim-Lenovo-G50-70:~/rtl8821CU$ sudo ./dkms-install.sh
+--Running the dongle binary
+sudo modprobe 8821cu
+
+
+
+**********************C++**********************
+https://gitlab.com/hapigoluky/miscellaneous.git
+
+--C++ Miscellaneous Source Code Directory
+/home/aasim/CodeBlocks/Miscellaneous
+
+--Building the 'test' binary for Miscellaneous project
+cmake -DCMAKE_BUILD_TYPE=Debug ..; make; ./test_main_bin
+
+--Gitlab Runner
+config present at: sudo vi /etc/gitlab-runner/config.toml
+
+
+
+**********************Python********************************
+https://gitlab.com/hapigoluky/tradedecider.git
+
+--TradeDecider Source Code Directory
+/home/aasim/TradeDeciderGitLab
+
+
+----------------------Django
+--Create a new Django Project
+$ django-admin startproject django_project #Creating a new project named 'django_project'
+
+--Create an app within a Django Project
+$ python manage.py startapp blog #Creating a new app within the project named 'blog'
+
+--Starting the server to access the the same at http://localhost:8000 or http://127.0.0.1:8000
+$ python manage.py runserver
+
+--Html Templates
+Html templates files should be stored under <app>/templates/<app> folder structure. Eg. blog/templates/blog/templates.html
+
+
+**********************Docker/Kubernetes********************
+https://gitlab.com/hapigoluky/docker_k8s.git
+
+--Docker_K8s Source Code Directory
+/home/aasim/Docker_K8s
+
+
+
+**********************Linux**********************
+--top Command
+Sorting the process list
+One of the most frequent reasons to use a tool like top is to find out which process is consuming the most resources. You can press the following keys to sort the list:
+
+‘M’ to sort by memory usage
+‘P’ to sort by CPU usage
+‘N’ to sort by process ID
+‘T’ to sort by the running time
+By default, top displays all results in descending order. However, you can switch to ascending order by pressing ‘R’.
+
+
+**********************Interview Prep************************
+I am currently working with Macquarie Bank as the Lead Developer and Solution Designer for the Global Interest Rates Swaps Desks.
+I am responsible for the Straight Through Processing of various IR Derivative products for Global IR and FX Desk which roles under FICC Division,
+Emerging Markets Desk and the Structured Global Markets Desk.
+I am also part of the Unified Trade Processor Team. The mandate for this team is to design and develop the next gen trade capture architecture for the bank.
+
+Before joining Macquarie, I was working with Credit Suisse within RFIT Credit Scenarios and Stress Testing Team.
+I had a dual hatted role of being the Regional Delivery Lead and the Lead Developer for the Strategic Stress Testing Platform.
+I have worked with CS over a period of 6 years interspersed with a short stint for NCDEX - a commodity exchange in India.
+
