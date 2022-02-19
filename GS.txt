@@ -1,0 +1,85 @@
+boolean isPowerOfTen(int x) // Need to handle case where x > INTEGER.MAX_VALUE or < MIN_VALUE
+
+int findMin(int a[])
+// array is sorted in increasing order, but is rotated some spaces i.e. {6, 1, 2, 3, 4, 5} or {4, 5, 6, 1, 2, 3}
+	
+What is DNL
+What is cache
+Convert 10 based number to 7 based 
+
+String compression and one about calculating the maximum average of students' scores in a 2D array
+	
+Matrix Game  
+Design an elevator
+Rotate a string 
+
+1) what is the second smallest integer in the an int array.
+      I did a iteration keeping track of the smallest and second smallest.
+	
+2) find the minimum sum of integer equal or less to a number.
+	
+Leetcode 1: Occurrences of substring in a string.
+Leetcode 2: Sort array of strings by size.
+Round 3: Tell me the must challenging project you work on and leetcode of two string, one is rotate, return true if rotate.
+
+Calculate the average of grades and return the highest grade. Glassdoor question: { "charles: 99", "bob:86", "charles:97"} . Return bob: 86.
+Trapping Rain water 
+asked me to resolve concurrency issue 
+
+find median of two sorted array, 
+hash map implementation, 
+2nd smallest in a array.
+
+problem using array list of arrray list 
+Find the 2nd smallest number in an array
+
+- Create Hashmap
+- Multi-threading questions - hard (easy if taken Masters level OS course in college)
+- Java Garbage collection questions
+- Array/String manipulation - Leetcode basic/medium difficulty
+- Distributed systems design questions
+
+Create a function that takes in a string array and sorts out the words according to their sizes.
+
+2D Array, best average calculator using HashMap
+
+Implement BST
+
+find kth last node from the end
+
+Easy - {"James","70"},{"Fernando","90"},{"Nick","60"}, {"James","10"}
+Ans should be name = Fernando, max avg =90
+Moderate - Find if cycle exists in an array[]
+
+Move all zeroes to the beginning of given array. This needs to be in linear time.
+
+Partition Problem", which is NP-Hard and is solved by famous Mathematician "Ramanuyan".
+
+Buy and sell stock, 2 SUM, 2nd largest element in a BST, design a stock trading system, design a router etc  
+
+Design LRU cache.
+
+Sort an array of numbers with binary search 
+
+find a node in BST
+
+binary search tree, graphs,sparse tables, banking program
+
+1. IsAnagram
+2. Count unique substring of length k 
+
+Reverse words in this sentence
+
+Implement a HashMap class.
+
+First question : Given a sorted array which has been rotated k times , need to find k?
+Second Question : Given a binary tree find the maximum sum from leaf to leaf?
+THird Question : Same as Second now i need to optimize it to work from any node to node?
+
+A kid wants to travel up n steps. She can only go 1, 2 or 3 steps at a time. How many different ways can she get to the nth step?  
+
+Create a stock profile using oop 
+
+nterview Questions
+
+If you can race only 5 horses at a time, given 20 horses, what is the lowest number of races you need to host to determine the top 3 horses 
