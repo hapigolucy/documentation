@@ -1,0 +1,11 @@
+
+--Cache
+Considerations for using a Cache System:
+	1. Decide when to use cache. Consider using cache when data is read frequently but modified infrequently.
+	2. Expiration policy. Data needs to have expiration policy without which data will be stored in the memory permanently.
+	3. Consistency. Involves keeping the data store and cache in sync.
+	4. Eviction Policy. Once the cache is full, any request to add items might cause items to be removed.
+	
+--Content Delivery Network (CDN)
+Network of geographically dispersed servers used to deliver static content. CDN servers cache static content like images, videos, CSS, JavaScript files, etc.
+
