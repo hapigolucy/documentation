@@ -1,0 +1,12 @@
+--------------------------------------------Ports--------------------------------------------
+Ports are logical connections used by programs and services to exchange information.
+It specicifically determines which program or serviceon a computer or server that is going to be used.
+
+Port Numbers range between 0 - 65535
+Three Categories of Ports:
+0 - 1023        -> System or well known ports
+    Eg.: 80 -> http, 443 -> https, 21 -> ftp, 25 smtp
+1024 - 49151    -> User or Registered Ports. Ports registered by companies and developers for a particular service.
+    Eg.: 1102 -> Adobe Server, 1433 -> Microsoft SQL Server, 1416 -> Novell, 1527 -> Oracle
+49152 0 65535   -> Dynamic or Private Ports. These are port that your computer assigns temporarily to itself during a session.
+
