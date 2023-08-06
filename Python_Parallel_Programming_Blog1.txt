@@ -1,0 +1,35 @@
+******************************
+Parallel Programming in Python
+******************************
+Python offers a wide range of libraries and frameworks that enable efficient computations. 
+However, parallel programming in Python can be challenging due to the presence of the Global Interpreter Lock (GIL), making it a rather intricate task.
+
+The Global Interpreter Lock (GIL) is a mechanism present in Python that ensures sequential execution of Python bytecodes by allowing only one thread at a time. 
+It is an feature inherent to CPython, the predominant and widely adopted Python interpreter, and serves as the standard implementation of Python. 
+The GIL serves the purpose of simplifying memory management and safeguarding data structures within Python's runtime environment. 
+Nevertheless, it brings about a constraint where only a single thread can execute Python code concurrently, thereby preventing true parallel execution in programs that employ multiple threads. 
+This constraint can have an impact on the performance of specific multi-threaded applications, particularly those that heavily rely on CPU-bound computations.
+
+CPU-bound computations are tasks that heavily depend on the processing capability of the CPU. 
+These tasks usually involve intricate calculations or data manipulation that demand substantial computational resources. 
+Some instances of CPU-bound computations encompass the following:
+1. Matrix multiplication: Conducting extensive numerical calculations involving large-scale matrix operations.
+2. Image or video processing: Employing filters, transformations, or compression algorithms to manipulate images or videos, which entails performing intensive computations at the pixel level.
+3. Cryptography: Executing complex mathematical operations for cryptographic algorithms, such as encryption or decryption.
+4. Simulation or modeling: Running simulations or mathematical models that necessitate iterative calculations and data processing.
+5. Data analysis: Performing computationally demanding operations on substantial datasets, such as statistical analysis, machine learning algorithms, or data mining.
+
+On the contrary, non CPU-bound computations refer to tasks that don't heavily depend on the CPU and typically involve waiting for external resources or performing I/O operations. 
+Here are some examples of non CPU-bound computations:
+1. Network operations: Transmitting or receiving data over a network, such as sending HTTP requests or downloading files.
+2. Database queries: Fetching data from a database or executing database operations.
+3. File I/O: Reading from or writing to files stored on disk.
+4. User input or interaction: Waiting for user input or responding to user actions within a graphical user interface.
+
+In non CPU-bound computations, the performance is often limited by the speed of the external resources (e.g., network bandwidth, disk read/write speed) rather than the processing power of the CPU.
+
+Python does not possess true multithreading capabilities. 
+However, it is important to understand the concepts of threads and processes. 
+In the upcoming posts, we will provide an introduction to these fundamental concepts and explore how they are handled within the Python programming language.
+
+Next Up: Processes and threads

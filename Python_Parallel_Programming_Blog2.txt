@@ -1,0 +1,19 @@
+******************************
+Next Up: Processes and threads
+******************************
+A PROCESS can be defined as an executing instance of a program that is managed by the operating system. 
+It operates within its own distinct memory space and has access to system resources, essentially functioning as an isolated entity. 
+A THREAD, on the other hand, is a smaller unit within a process. 
+It represents an individual sequence of instructions that can be scheduled and executed by the CPU. 
+Threads share the same memory space and resources within a process, enabling concurrent execution of multiple tasks.
+
+Processes possess dedicated memory space and are allocated dedicated resources by the operating system. 
+Each process maintains its own distinct copies of data, variables, file handles, and other resources. 
+Threads within a process share the same memory space and resources as their parent process. 
+They have direct access to and can modify the memory and resources of the process they belong to.
+
+Inter-process communication (IPC) generally entails more intricate procedures and necessitates the use of explicit mechanisms like pipes, sockets, or shared memory. 
+Since processes possess separate memory spaces, coordination and communication between processes require explicit handling. 
+In contrast, threads can conveniently communicate with one another by utilizing shared variables and data within the same memory space. 
+Synchronization mechanisms such as locks, mutexes, and condition variables can be employed to facilitate coordinated access to shared resources among threads.
+
